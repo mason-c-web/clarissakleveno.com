@@ -12,6 +12,13 @@ export default function Page() {
         src={"/images/sewingmachine.png"}
         className="lg:max-w-sm md:max-w-sm object-contain md:object-cover"
       />
+
+      <p className="py-4 text-center lg:max-w-7/10 m-auto mb-5 ">
+        I teach sewing lesson in share office space in Ballard. My rate sliding
+        scale from $40-$60 and hour, with lessons being 2 hours miniumum. The
+        different topics I teach are available below.
+      </p>
+
       <p className="py-4 text-center lg:max-w-7/10 m-auto mb-5 ">
         I'm currently not offering lessons while I'm looking for a new location
         to host sewing lessons in Ballard. If you have shared office space or
